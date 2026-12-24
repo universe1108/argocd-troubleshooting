@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: nginx:43
+        image: nginx:invalidversion
         ports:
         - containerPort: 80
